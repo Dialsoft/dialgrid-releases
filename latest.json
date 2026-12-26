@@ -1,0 +1,14 @@
+{
+  "name": "DIALGRID",
+  "description": "GridLoc: four in a row between callers, for The Major BBS v10",
+  "version": "1.0.1",
+  "tag": "DIALGRID-v1.0.1",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialgrid-releases/releases/download/DIALGRID-v1.0.1/DIALGRID-v1.0.1-Setup.exe",
+  "setup_size": 361012,
+  "zip": "https://github.com/Dialsoft/dialgrid-releases/releases/download/DIALGRID-v1.0.1/DIALGRID-v1.0.1.zip",
+  "zip_size": 91715,
+  "release": "https://github.com/Dialsoft/dialgrid-releases/releases/tag/DIALGRID-v1.0.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialgrid-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialgrid-releases/main/INSTALL.TXT"
+}
