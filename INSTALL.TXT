@@ -1,0 +1,77 @@
+DIALGRID  GridLoc for The Major BBS v10                    Install Guide v1.0.1
+==============================================================================
+
+Four in a row, live between callers, in ANSI.
+GridLoc (1996-1999) by PSI, PolarShock Interactive.
+This version by Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  No runtimes, no activation code, no trial period.
+- ANSI is best.  Callers without it can play too: they get the board as
+  plain text.
+
+UPGRADING
+Do the same as below, over the old version.  Scores and the settings made on
+the setup pages are kept.  The installer also carries your CNF changes over
+to the new DIALGRID.MSG, and keeps the old file in DIALGRID\BACKUP.  The zip
+does not: with it, set them again.
+Scores of PSI's GridLoc can't be used; everybody starts from zero.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALGRID-v1.0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALGRID-v1.0.1.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "GridLoc" (for example under your games menu).  If the offline
+editor doesn't list it, add the page with Menu Magician while the BBS is
+running.  The audit trail shows DIALGRID LOADED at startup.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALGRID.DLL   the game
+    DIALGRID.MDF   module definition
+    DIALGRID.MSG   options and text (the BBS builds DIALGRID.MCV from it)
+In C:\BBSV10\DIALGRID:
+    DIALGRID.TXT   this guide        DIALGRID.RLN  release notes
+    DIALMRG.EXE   carries your edits of DIALGRID.MSG over on an update
+    DIALUNIN.EXE  uninstaller, DIALINST.LOG what Setup did (installer only)
+Created by the game (in C:\BBSV10\DIALGRID):
+    DIALGRID.DAT   scores            DIALGRID.CFG  settings
+    DIALGRID.LOG   only if turned on
+
+FIRST LOOK
+Type /chal computer to play against the computer.  With a friend on the BBS,
+type /chal and the name; the friend enters GridLoc and types /acc.  Left and
+right arrow and Enter drop a piece, or type 1 to 7.  ? shows all commands.
+
+SETTINGS
+Type SETUP (page 1, the game) or SETUP 2 (page 2, access and look) in
+GridLoc.  Changes work at once.  The same settings, and every text the
+callers see, are in CNF as well.  Only holders of the SYSOP key can open the
+pages; the CFGKEY option changes that.  RESET sets all scores to zero.
+
+IF SOMETHING IS WRONG
+- "DIALGRID OLD DIALGRID.MSG" in the audit trail: the options file is from
+  another version and the game stays off.  Install again.
+- The game isn't there: no Menu Tree page uses it yet.
+
+REMOVING IT
+Windows Settings, Apps, DIALGRID, or C:\BBSV10\DIALGRID\DIALUNIN.EXE.  It
+asks before it deletes the scores.  Take the page out of the Menu Tree.
+
+CREDITS
+PSI, PolarShock Interactive - the original GridLoc.
+Marc (Dialsoft) - idea, requirements, testing on a live board.
+Claude (Anthropic AI) - code, builds and tests.
